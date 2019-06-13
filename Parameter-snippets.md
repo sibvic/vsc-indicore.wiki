@@ -1,1 +1,13 @@
-Welcome to the vsc-indicore wiki!
+# Parameter snippets
+
+## addLineParams/addLineParamsTool/addLineParamsClipboard/addLineParamsClipboardTool
+
+Add line color, width and style parameters for an indicator or a tool. Clipboard version uses value from the clipboard as an id of the parameters.
+
+## addLineWidthParam/addLineWidthParamTool/addLineWidthParamClipboard/addLineWidthParamClipboardTool
+
+Add line width parameter for an indicator or a tool. Clipboard version uses value from the clipboard as an id of the parameter.
+
+## addLineStyleParam/addLineStyleParamTool/addLineStyleParamClipboard/addLineStyleParamClipboardTool
+
+Add line style parameter for an indicator or a tool. Clipboard version uses value from the clipboard as an id of the parameter.
