@@ -17,3 +17,16 @@ Translates into
         indicator:type(|core.Oscillator,core.Indicator|);
         -- TODO: parameters
     end
+
+## indicatorPrepare
+
+Translates into
+
+    function Prepare(nameOnly)
+        source = instance.source;
+        local name = string.format("%s(%s)", profile:id(), source:name());
+        instance:name(name);
+        if nameOnly then
+            return ;
+        end
+    end
