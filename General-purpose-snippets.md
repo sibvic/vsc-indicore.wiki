@@ -30,3 +30,10 @@ Translates into
             return ;
         end
     end
+
+## indicatorUpdate
+
+Translates into
+
+    function Update(period, mode)
+    end
