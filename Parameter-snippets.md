@@ -19,3 +19,12 @@ Add indicator parameter for transparency.
 Translates into
 
     indicator.parameters:addInteger(transparency, name, description, 50, 0, 100);
+
+## strategyBidAskParam
+
+Add bid/ask parameter for a strategy
+
+Translates into
+
+    strategy.parameters:addBoolean("type", "Price type", "description", |true,false|);
+    strategy.parameters:setFlag("type", core.FLAG_BIDASK);
