@@ -22,6 +22,7 @@ Translates into
 
 Translates into
 
+    local source;
     function Prepare(nameOnly)
         source = instance.source;
         local name = string.format("%s(%s)", profile:id(), source:name());
