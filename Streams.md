@@ -17,3 +17,11 @@ Add internal stream.
 Translates into
 
     stream = instance:addInternalStream(firstPeriod, extent);
+
+## createChannel
+
+Create channel between two streams.
+
+Translates into
+
+    instance:createChannelGroup(label, id, first, second, color, alpha, |true,false|);
