@@ -1,8 +1,15 @@
 # Parameter snippets
 
-## addLineParams/addLineParamsTool/addLineParamsClipboard/addLineParamsClipboardTool
+## addStreamStylingParams/addLineParamsTool/addStreamStylingParamsClipboard/addLineParamsClipboardTool
 
 Add line color, width and style parameters for an indicator or a tool. Clipboard version uses value from the clipboard as an id of the parameters.
+
+Translates into
+
+    indicator.parameters:addColor("id_color", "name Color", "description Color", core.colors().Red);
+    indicator.parameters:addInteger("id_width", "name Width", "description Width", 1, 1, 5);
+    indicator.parameters:addInteger("id_style", "name Style", "description Style", |core.LINE_SOLID,core.LINE_NONE,core.LINE_DASH,core.LINE_DOT,core.LINE_DASHDOT|);
+    indicator.parameters:setFlag("id_style", core.FLAG_LINE_STYLE);
 
 ## addLineWidthParam/addLineWidthParamTool/addLineWidthParamClipboard/addLineWidthParamClipboardTool
 
