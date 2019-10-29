@@ -1,5 +1,13 @@
 # Parameter snippets
 
+## indicatorColorParam/indicatorColorParamClipboard
+
+Add color parameter.
+
+Translates into
+
+    indicator.parameters:addColor(id, name, description, core.colors().red)
+
 ## addStreamStylingParams/addLineParamsTool/addStreamStylingParamsClipboard/addLineParamsClipboardTool
 
 Add line color, width and style parameters for an indicator or a tool. Clipboard version uses value from the clipboard as an id of the parameters.
