@@ -60,10 +60,10 @@ Translates into
 
     indicator.parameters:addInteger(id, name, description, defaultValue, minimalValue, maximalValue)
 
-## indicatorDoubleParam, indicatorDoubleParamClipboard
+## doubleParam, doubleParamClipboard
 
-Add doubleparameter.
+Add double parameter.
 
 Translates into
 
-    indicator.parameters:addDouble(id, name, description, defaultValue, minimalValue, maximalValue)
+    |indicator,strategy,tool|.parameters:addDouble(id, name, description, defaultValue, minimalValue, maximalValue)
