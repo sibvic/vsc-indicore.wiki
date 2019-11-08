@@ -82,3 +82,10 @@ Translates into
 
     function ExtAsyncOperationFinished(cookie, success, message, message1, message2)
     end
+
+## ExtUpdate
+
+Translates into
+
+    function ExtUpdate(id, source, period)
+    end
