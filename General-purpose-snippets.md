@@ -18,6 +18,7 @@ Translates into
         strategy.parameters:addBoolean("type", "Price Type", "", "Bid");
         strategy.parameters:setFlag("type", core.FLAG_BIDASK);
         strategy.parameters:addString("timeframe", "Timeframe", "", "m1");
+        strategy.parameters:setFlag("timeframe", core.FLAG_PERIODS);
         strategy.parameters:addBoolean("AllowTrade", "Allow strategy to trade", "", false);
         strategy.parameters:setFlag("AllowTrade", core.FLAG_ALLOW_TRADE);
         strategy.parameters:addString("Account", "Account to trade on", "", "");
