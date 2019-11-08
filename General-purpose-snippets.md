@@ -53,6 +53,22 @@ Translates into
         end
     end
 
+## strategyPrepare
+
+Translates into
+
+    local MAIN_SOURCE_ID = 1
+    local main_source;
+    function Prepare(nameOnly)
+        local name = profile:id() .. "(" .. instance.bid:name() .. ")"
+        instance:name(name)
+        if nameOnly then
+            return
+        end
+
+        main_source = ExtSubscribe(MAIN_SOURCE_ID, nil, instance.parameters.timeframe, instance.parameters.type, "bar")
+    end
+
 ## indicatorUpdate
 
 Translates into
