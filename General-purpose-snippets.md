@@ -6,6 +6,26 @@ Translates into
 
      core.host:trace(tostring(data));
 
+## strategyInit
+
+Translates into
+
+    function Init()
+        strategy:name("Name");
+        strategy:description("description");
+        strategy:type(|core.Both,core.Signal,core.Strategy|);
+        strategy:setTag("NonOptimizableParameters", "StartTime,StopTime,ToTime,signaler_ToTime,signaler_show_alert,signaler_play_soundsignaler_sound_file,signaler_recurrent_sound,signaler_send_email,signaler_email,signaler_show_popup,signaler_debug_alert,use_advanced_alert,advanced_alert_key");
+        strategy.parameters:addBoolean("type", "Price Type", "", "Bid");
+        strategy.parameters:setFlag("type", core.FLAG_BIDASK);
+        strategy.parameters:addString("timeframe", "Timeframe", "", "m1");
+        strategy.parameters:addBoolean("AllowTrade", "Allow strategy to trade", "", false);
+        strategy.parameters:setFlag("AllowTrade", core.FLAG_ALLOW_TRADE);
+        strategy.parameters:addString("Account", "Account to trade on", "", "");
+        strategy.parameters:setFlag("Account", core.FLAG_ACCOUNT);
+        strategy.parameters:addInteger("Amount", "Trade Amount in Lots", "", 1, 1, 1000000);
+        -- TODO: parameters
+    end
+
 ## indicatorInit
 
 Translates into
