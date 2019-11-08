@@ -89,3 +89,9 @@ Translates into
 
     function ExtUpdate(id, source, period)
     end
+
+## strategyInclude
+
+Translates into
+
+    dofile(core.app_path() .. "\strategies\standard\include\helper.lua");
