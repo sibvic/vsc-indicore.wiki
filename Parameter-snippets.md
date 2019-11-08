@@ -59,3 +59,11 @@ Add integer parameter.
 Translates into
 
     indicator.parameters:addInteger(id, name, description, defaultValue, minimalValue, maximalValue)
+
+## indicatorDoubleParam, indicatorDoubleParamClipboard
+
+Add doubleparameter.
+
+Translates into
+
+    indicator.parameters:addDouble(id, name, description, defaultValue, minimalValue, maximalValue)
