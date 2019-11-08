@@ -75,3 +75,10 @@ Translates into
 
     function Update(period, mode)
     end
+
+## ExtAsyncOperationFinished
+
+Translates into
+
+    function ExtAsyncOperationFinished(cookie, success, message, message1, message2)
+    end
