@@ -1,12 +1,12 @@
 # Parameter snippets
 
-## indicatorColorParam/indicatorColorParamClipboard
+## colorParam, colorParamClipboard
 
 Add color parameter.
 
 Translates into
 
-    indicator.parameters:addColor(id, name, description, core.colors().red)
+    |indicator,strategy,tool|.parameters:addColor(id, name, description, core.colors().Red);
 
 ## addStreamStylingParams/addLineParamsTool/addStreamStylingParamsClipboard/addLineParamsClipboardTool
 
