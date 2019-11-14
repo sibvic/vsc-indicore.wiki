@@ -67,3 +67,11 @@ Add double parameter.
 Translates into
 
     |indicator,strategy,tool|.parameters:addDouble(id, name, description, defaultValue, minimalValue, maximalValue)
+
+## booleanParam, booleanParamClipboard
+
+Add boolean parameter.
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addBoolean(id, name, description, defaultValue);
