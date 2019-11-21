@@ -44,21 +44,13 @@ Translates into
     strategy.parameters:addBoolean("type", "Price type", "description", |true,false|);
     strategy.parameters:setFlag("type", core.FLAG_BIDASK);
 
-## strategyIntegerParam, strategyIntegerParamClipboard
+## integerParam, integerParamClipboard
 
 Add integer parameter.
 
 Translates into
 
-    strategy.parameters:addInteger(id, name, description, defaultValue, minimalValue, maximalValue)
-
-## indicatorIntegerParam, indicatorIntegerParamClipboard
-
-Add integer parameter.
-
-Translates into
-
-    indicator.parameters:addInteger(id, name, description, defaultValue, minimalValue, maximalValue)
+    |indicator,strategy,tool|.parameters:addInteger(id, name, description, defaultValue, minimalValue, maximalValue)
 
 ## doubleParam, doubleParamClipboard
 
