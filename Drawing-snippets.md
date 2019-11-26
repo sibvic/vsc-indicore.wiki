@@ -1,0 +1,11 @@
+## enumVisibleBars
+
+Enumerates visible bars in the Draw function.
+
+Translates into
+
+    local from_bar = math.max(source:first(), context:firstBar())
+    local to_bar = math.min(context:lastBar(), source:size() - 1)
+    for i = from_bar, to_bar, 1 do
+        local x_center, x_left, x_right = context:positionOfBar(i);
+    end
