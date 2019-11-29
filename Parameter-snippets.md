@@ -67,3 +67,11 @@ Add boolean parameter.
 Translates into
 
     |indicator,strategy,tool|.parameters:addBoolean(id, name, description, defaultValue);
+
+## stringParam, stringParamClipboard
+
+Add string parameter.
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addString(id, name, description, defaultValue);
