@@ -75,3 +75,12 @@ Add string parameter.
 Translates into
 
     |indicator,strategy,tool|.parameters:addString(id, name, description, defaultValue);
+
+## timeframeParam
+
+Timeframe parameter
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addString("timeframe", "name", "", "m5");
+    |indicator,strategy,tool|.parameters:setFlag("timeframe", |core.FLAG_PERIODS,core.FLAG_BARPERIODS|);
