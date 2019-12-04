@@ -120,7 +120,7 @@ Translate into
         strategy.parameters:addStringAlternative(id, "VAMA", "", "VAMA");
     end
 
-    function CreateAverages(method, source, period)
+    function CreateAverages(period, method, source)
         if method == "MVA" or method == "EMA" or method == "ARSI" 
             or method == "KAMA" or method == "LWMA" or method == "SMMA"
             or method == "VIDYA"
