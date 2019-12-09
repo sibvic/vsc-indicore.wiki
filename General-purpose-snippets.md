@@ -1,10 +1,25 @@
-# General purpose snippets
-
 ## debugTraceClipboard
 
 Translates into
 
      core.host:trace(tostring(data));
+
+## toolInit
+
+Translates into
+
+    function Init()
+        tool:name("Tool name");
+        tool:description("Tool description");
+        tool:icon("");
+        tool.creationStrategy:setPattern(core.|Click,DoubleClick,DragClickDragClick|);
+        tool.creationStrategy:setMaxClickCount(0);
+        tool.creationStrategy:setNeedParamsAfterPattern(|true,false|);
+        tool:setTag("group", "Shapes");
+        tool:setTag("orderInGroup", "1");
+        tool:setTag("NonResetableParameters", "param1,param2");
+        tool:setTag("requiredPaneType", "hasStreams");
+    end
 
 ## strategyInit
 
