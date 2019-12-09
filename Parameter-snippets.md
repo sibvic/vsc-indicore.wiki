@@ -141,3 +141,13 @@ Translates into
 
     |indicator,strategy,tool|.parameters:addInteger("id_period", "name Period", "", period);
     AddAverages("id_method", "name Method", "|MVA,EMA,Wilder,LWMA,SineWMA,TriMA,LSMA,SMMA,HMA,ZeroLagEMA,DEMA,T3,ITrend,Median,GeoMean,REMA,ILRS,IE/2,TriMAgen,JSmooth,KAMA,ARSI,VIDYA,HPF,VAMA|");
+
+## pointParams
+
+Parameters for a point
+
+Translates into
+
+    |indicator,tool|.parameters:addDouble("rate_main", "Rate 1", "", 0);
+    |indicator,tool|.parameters:addDate("date_main", "Date 1", "", 0);
+    |indicator,tool|.parameters:setFlag("date_main", core.FLAG_DATETIME);
