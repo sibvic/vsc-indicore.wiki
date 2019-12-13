@@ -151,3 +151,12 @@ Translates into
     |indicator,tool|.parameters:addDouble("rate_main", "Rate 1", "", 0);
     |indicator,tool|.parameters:addDate("date_main", "Date 1", "", 0);
     |indicator,tool|.parameters:setFlag("date_main", core.FLAG_DATETIME);
+
+## instrumentParam
+
+Instrument parameter
+
+Translates info
+
+    |indicator,strategy,tool|.parameters:addString("timeframe", "name", "", "m5");
+    |indicator,strategy,tool|.parameters:setFlag("timeframe", core.FLAG_INSTRUMENTS);
