@@ -158,5 +158,5 @@ Instrument parameter
 
 Translates info
 
-    |indicator,strategy,tool|.parameters:addString("timeframe", "name", "", "m5");
-    |indicator,strategy,tool|.parameters:setFlag("timeframe", core.FLAG_INSTRUMENTS);
+    |indicator,strategy,tool|.parameters:addString("instrument", "name", "", "EUR/USD");
+    |indicator,strategy,tool|.parameters:setFlag("instrument", core.FLAG_INSTRUMENTS);
