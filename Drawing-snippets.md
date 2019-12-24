@@ -9,3 +9,9 @@ Translates into
     for i = from_bar, to_bar, 1 do
         local x_center, x_left, x_right = context:positionOfBar(i);
     end
+
+## context:createPen
+
+Translates into
+
+    context:createPen(objid, |context.SOLID,context.DOT,context.DASH,context.DASHDOT,context.DASHDOTDOT,context:convertPenStyle(penStyle)|, width, color);
