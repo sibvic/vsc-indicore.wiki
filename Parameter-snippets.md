@@ -27,13 +27,13 @@ Add line width parameter for an indicator or a tool. Clipboard version uses valu
 
 Add line style parameter for an indicator or a tool. Clipboard version uses value from the clipboard as an id of the parameter.
 
-## indicatorTransparencyParam
+## transparencyParam
 
-Add indicator parameter for transparency.
+Add indicator/tool parameter for transparency.
 
 Translates into
 
-    indicator.parameters:addInteger(transparency, name, description, 50, 0, 100);
+    |indicator,tool|.parameters:addInteger("transparency", name, description, 50, 0, 100);
 
 ## strategyBidAskParam
 
