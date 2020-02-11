@@ -118,12 +118,13 @@ Translate into
         strategy.parameters:addStringAlternative(id, "VIDYA", "", "VIDYA");
         strategy.parameters:addStringAlternative(id, "HPF", "", "HPF");
         strategy.parameters:addStringAlternative(id, "VAMA", "", "VAMA");
+        strategy.parameters:addStringAlternative(id, "Regression", "", "REGRESSION");
     end
 
     function CreateAverages(period, method, source)
         if method == "MVA" or method == "EMA" or method == "ARSI" 
             or method == "KAMA" or method == "LWMA" or method == "SMMA"
-            or method == "VIDYA"
+            or method == "VIDYA" or method == "REGRESSION"
         then
             --assert(core.indicators:findIndicator(method) ~= nil, method .. " indicator must be installed");
             return core.indicators:create(method, source, period);
