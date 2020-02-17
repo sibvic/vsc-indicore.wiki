@@ -1,8 +1,17 @@
 # Parameter snippets
 
+## priceParam, priceParamClipboard
+
+Add the price parameter.
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addDouble(id, name, description, defaultValue, minimalValue, maximalValue)
+    |indicator,strategy,tool|.parameters:setFlag(id, core.FLAG_PRICE)
+
 ## colorParam, colorParamClipboard
 
-Add color parameter.
+Add the color parameter.
 
 Translates into
 
