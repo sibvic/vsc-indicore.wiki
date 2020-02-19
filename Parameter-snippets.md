@@ -172,9 +172,18 @@ Translates into
 
 ## instrumentParam
 
-Instrument parameter
+Instrument parameter.
 
 Translates info
 
     |indicator,strategy,tool|.parameters:addString("instrument", "name", "", "EUR/USD");
     |indicator,strategy,tool|.parameters:setFlag("instrument", core.FLAG_INSTRUMENTS);
+
+## addStringAlternativeParam, addStringAlternativeParamClipboard
+
+Add string parameters with an alternative.
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addString("id", "name", "description", "value");
+    |indicator,strategy,tool}.parameters:addStringAlternative("id", "name", "description", "value");
