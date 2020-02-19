@@ -152,6 +152,14 @@ Translates into
     |indicator,strategy,tool|.parameters:addInteger("id_period", "name Period", "", period);
     AddAverages("id_method", "name Method", "|MVA,EMA,Wilder,LWMA,SineWMA,TriMA,LSMA,SMMA,HMA,ZeroLagEMA,DEMA,T3,ITrend,Median,GeoMean,REMA,ILRS,IE/2,TriMAgen,JSmooth,KAMA,ARSI,VIDYA,HPF,VAMA|");
 
+## createAverage
+
+Creates averages indicator.
+
+Translates into
+
+    id = CreateAverages(instance.parameters.id_period, instance.parameters.id_method, source);
+
 ## pointParams
 
 Parameters for a point
