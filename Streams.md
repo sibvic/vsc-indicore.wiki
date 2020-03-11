@@ -33,3 +33,23 @@ Gets indicator candle stream.
 Translates into
 
     indi:getCandleOutput(index);
+
+## enumPanes
+
+Enumerates chart panes.
+
+Translates into
+
+    for i = 0, core.host.Window.Panes:getCount() - 1 do
+        local pane = core.host.Window.Panes:get(i);
+    end
+
+## enumPaneStreams
+
+Enumerates streams on the chart pane.
+
+Translates into
+
+    for ii = 0, pane.Data:getStreamCount() - 1 do
+        local stream = pane.Data:getStream(ii);
+    end
