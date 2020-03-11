@@ -12,7 +12,7 @@ Translates into
 
 ## addInternalStream
 
-Add internal stream.
+Add the internal stream.
 
 Translates into
 
@@ -20,8 +20,16 @@ Translates into
 
 ## createChannel
 
-Create channel between two streams.
+Create a channel between two streams.
 
 Translates into
 
     instance:createChannelGroup(label, id, first, second, color, alpha, |true,false|);
+
+## getIndicatorCandle
+
+Gets indicator candle stream.
+
+Translates into
+
+    indi:getCandleOutput(index);
