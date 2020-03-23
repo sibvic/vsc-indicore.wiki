@@ -53,3 +53,11 @@ Translates into
     for ii = 0, pane.Data:getStreamCount() - 1 do
         local stream = pane.Data:getStream(ii);
     end
+
+## getIndiStreamColor
+
+Get indicator stream color
+
+Translates into
+
+    indi.DATA:colorI(period)
