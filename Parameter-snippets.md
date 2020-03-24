@@ -187,3 +187,12 @@ Translates into
 
     |indicator,strategy,tool|.parameters:addString("id", "name", "description", "value");
     |indicator,strategy,tool}.parameters:addStringAlternative("id", "name", "description", "value");
+
+## macdParameters
+
+MACD parameters
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addInteger("macd_SN", "MACD Short EMA", "", 12, 2, 1000);
+    |indicator,strategy,tool|.parameters:addInteger("macd_LN", "MACD Long EMA", "", 26, 2, 1000);
