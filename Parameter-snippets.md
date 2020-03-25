@@ -196,3 +196,11 @@ Translates into
 
     |indicator,strategy,tool|.parameters:addInteger("macd_SN", "MACD Short EMA", "", 12, 2, 1000);
     |indicator,strategy,tool|.parameters:addInteger("macd_LN", "MACD Long EMA", "", 26, 2, 1000);
+
+## getParam
+
+Get a parameter value
+
+Translates into
+
+    instance.parameters:get|Integer,Double|Boolean|String|Date|File|Color|(id)
