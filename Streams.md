@@ -61,3 +61,11 @@ Get indicator stream color
 Translates into
 
     indi.DATA:colorI(period)
+
+## drawLineStream
+
+Fills the stream with a line.
+
+Translates into
+
+    core.drawLine(output, core.rangeTo(to, length), value1, position1, value2, position2, color)
