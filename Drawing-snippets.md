@@ -15,3 +15,9 @@ Translates into
 Translates into
 
     context:createPen(objid, |context.SOLID,context.DOT,context.DASH,context.DASHDOT,context.DASHDOTDOT,context:convertPenStyle(penStyle)|, width, color);
+
+## createStyledPen
+
+Translates into
+
+    context:createPen(objid_pen, context:convertPenStyle(instance.parameters.objid_style), instance.parameters.objid_width, instance.parameters.objid_color);
