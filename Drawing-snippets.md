@@ -21,3 +21,15 @@ Translates into
 Translates into
 
     context:createPen(objid_pen, context:convertPenStyle(instance.parameters.objid_style), instance.parameters.objid_width, instance.parameters.objid_color);
+
+## measureText
+
+Translates into
+
+    context:measureText(font, text, |context.LEFT,context.RIGHT,context.CENTER,context.TOP,context.BOTTOM,context.VCENTER,context.NOPREFIX,context.SINGLELINE,context.RTLREADING,context.EXPANDTABS,context.END_ELLIPSIS,context.PATH_ELLIPSIS,context.WORDBREAK|)
+
+## createFont
+
+Translates into
+
+    context:createFont(objid, faceName, 0, context:pointsToPixels(height), |context.LEFT,context.RIGHT,context.CENTER,context.TOP,context.BOTTOM,context.VCENTER,context.NOPREFIX,context.SINGLELINE,context.RTLREADING,context.EXPANDTABS,context.END_ELLIPSIS,context.PATH_ELLIPSIS,context.WORDBREAK|);
