@@ -204,3 +204,12 @@ Get a parameter value
 Translates into
 
     instance.parameters:get|Integer,Double|Boolean|String|Date|File|Color|(id)
+
+## tradeParam
+
+Trade parameter.
+
+Translates into
+
+    strategy.parameters:addString("trade", "Trade", "", "");
+    strategy.parameters:setFlag("trade", core.FLAG_TRADE);
