@@ -213,3 +213,12 @@ Translates into
 
     strategy.parameters:addString("trade", "Trade", "", "");
     strategy.parameters:setFlag("trade", core.FLAG_TRADE);
+
+## atrParameters
+
+ATR parameters
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addInteger("atr_period", "ATR Period", "", 14);
+    |indicator,strategy,tool|.parameters:addDouble("atr_mult", "ATR Multiplicator", "", 1.0);
