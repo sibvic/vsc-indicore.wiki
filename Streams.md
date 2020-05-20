@@ -69,3 +69,14 @@ Fills the stream with a line.
 Translates into
 
     core.drawLine(output, core.rangeTo(to, length), value1, position1, value2, position2, color)
+
+## enumStreams
+
+Enumerate indicator streams.
+
+Translates into
+
+    local streamsCount = indi:getStreamCount();
+    for i = 0, streamsCount - 1 do
+        local stream = indi:getStream(i);
+    end
