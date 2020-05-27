@@ -231,3 +231,12 @@ Translates into
 
     |indicator,strategy,tool|.parameters:addInteger("bb_period", "BB Period", "", 14, 2, 1000);
     |indicator,strategy,tool|.parameters:addDouble("bb_deviations", "BB Deviations", "", 2.0, 0.1, 1000);
+
+## sarParameters
+
+SAR parameters
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addDouble("sar_step", "SAR Step", "", 0.02, 0.001, 1);
+    |indicator,strategy,tool|.parameters:addDouble("sar_max", "SAR Max", "", 0.2, 0.001, 10);
