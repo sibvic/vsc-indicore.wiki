@@ -222,3 +222,12 @@ Translates into
 
     |indicator,strategy,tool|.parameters:addInteger("atr_period", "ATR Period", "", 14);
     |indicator,strategy,tool|.parameters:addDouble("atr_mult", "ATR Multiplicator", "", 1.0);
+
+## bbParameters
+
+BB parameters
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addInteger("bb_period", "BB Period", "", 14, 2, 1000);
+    |indicator,strategy,tool|.parameters:addDouble("bb_deviations", "BB Deviations", "", 2.0, 0.1, 1000);
