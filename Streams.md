@@ -80,3 +80,19 @@ Translates into
     for i = 0, streamsCount - 1 do
         local stream = indi:getStream(i);
     end
+
+## getTextOutput
+
+Get indicator's text output
+
+Translates into
+
+    indi:getTextOutput(index)
+
+## getTextOutputCount
+
+Get indicator's text outputs count
+
+Translates into
+
+    indi:getTextOutputCount()
