@@ -196,6 +196,7 @@ Translates into
 
     |indicator,strategy,tool|.parameters:addInteger("macd_SN", "MACD Short EMA", "", 12, 2, 1000);
     |indicator,strategy,tool|.parameters:addInteger("macd_LN", "MACD Long EMA", "", 26, 2, 1000);
+    |indicator,strategy,tool|.parameters:addInteger("macd_IN", "MACD Signal", "", 9, 2, 1000);
 
 ## getParam
 
@@ -240,3 +241,13 @@ Translates into
 
     |indicator,strategy,tool|.parameters:addDouble("sar_step", "SAR Step", "", 0.02, 0.001, 1);
     |indicator,strategy,tool|.parameters:addDouble("sar_max", "SAR Max", "", 0.2, 0.001, 10);
+
+## ssdParameters
+
+SSD parameters
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addInteger("ssd_K", "Number of periods for %K", "The number of periods for %K.", 10, 2, 1000);
+    |indicator,strategy,tool|.parameters:addInteger("ssd_SD", "%D slowing periods", "The number of periods for slow %D.", 5, 2, 1000);
+    |indicator,strategy,tool|.parameters:addInteger("ssd_D", "Number of periods for %D", "The number of periods for %D.", 5, 2, 1000);
