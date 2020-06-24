@@ -251,3 +251,12 @@ Translates into
     |indicator,strategy,tool|.parameters:addInteger("ssd_K", "Number of periods for %K", "The number of periods for %K.", 10, 2, 1000);
     |indicator,strategy,tool|.parameters:addInteger("ssd_SD", "%D slowing periods", "The number of periods for slow %D.", 5, 2, 1000);
     |indicator,strategy,tool|.parameters:addInteger("ssd_D", "Number of periods for %D", "The number of periods for %D.", 5, 2, 1000);
+
+## addIntegerAlternativeParam
+
+Add integer parameters with alternatives
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addInteger("id", "name", "description", value);
+    |indicator,strategy,tool|.parameters:addIntegerAlternative("id", "name", "description", value);
