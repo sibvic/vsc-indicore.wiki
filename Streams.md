@@ -96,3 +96,11 @@ Get indicator's text outputs count
 Translates into
 
     indi:getTextOutputCount()
+
+## addTextOutput
+
+Adds a text output stream to the indicator.
+
+Translates into
+
+    id = instance:createTextOutput("id", "name", "font", font_size, core.|H_Center,H_Left,H_Right|, core.|V_Bottom,V_Center,V_Top|, color)
