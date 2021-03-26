@@ -260,3 +260,18 @@ Translates into
 
     |indicator,strategy,tool|.parameters:addInteger("id", "name", "description", value);
     |indicator,strategy,tool|.parameters:addIntegerAlternative("id", "name", "description", value);
+
+## addPriceTypeParam
+
+Add price parameter
+
+Translates into
+
+    |indicator,strategy,tool|.parameters:addString("id", "name", "description", "|Open,High,Low,Close,Median,Typical,Weighted");
+    |indicator,strategy,tool|.parameters:addStringAlternative("id", "Open", "", "Open");
+    |indicator,strategy,tool|.parameters:addStringAlternative("id", "High", "", "High");
+    |indicator,strategy,tool|.parameters:addStringAlternative("id", "Low", "", "Low");
+    |indicator,strategy,tool|.parameters:addStringAlternative("id", "Close", "", "Close");
+    |indicator,strategy,tool|.parameters:addStringAlternative("id", "Median", "", "Median");
+    |indicator,strategy,tool|.parameters:addStringAlternative("id", "Typical", "", "Typical");
+    |indicator,strategy,tool|.parameters:addStringAlternative("id", "Weighted", "", "Weighted");
