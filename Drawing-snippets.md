@@ -33,3 +33,11 @@ Translates into
 Translates into
 
     context:createFont(objid, faceName, 0, context:pointsToPixels(height), |context.LEFT,context.RIGHT,context.CENTER,context.TOP,context.BOTTOM,context.VCENTER,context.NOPREFIX,context.SINGLELINE,context.RTLREADING,context.EXPANDTABS,context.END_ELLIPSIS,context.PATH_ELLIPSIS,context.WORDBREAK|);
+
+## drawLabel1
+
+Creates or replaces a label (advanced version).
+
+Translates into
+
+    core.host:execute("drawLabel1", id, x, |core.CR_CHART,core.CR_LEFT,core.CR_RIGHT,core.CR_CENTER|, y, |core.CR_CHART,core.CR_TOP,core.CR_BOTTOM,core.CR_CENTER|, |core.H_Left,core.H_Center,core.H_Right|, |core.V_Top,core.V_Center,core.V_Bottom|, font, color, text)
