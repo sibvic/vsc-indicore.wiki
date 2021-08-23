@@ -104,3 +104,11 @@ Adds a text output stream to the indicator.
 Translates into
 
     id = instance:createTextOutput("id", "name", "font", font_size, core.|H_Center,H_Left,H_Right|, core.|V_Bottom,V_Center,V_Top|, color)
+
+## textOutput_get
+
+The method returns the text label that is set at the specified period.
+
+Translates into
+
+    local level, label, tooltip, color = text_output:get(period)
